@@ -1,3 +1,3 @@
 # Hi, I'm Allen 👋
 
-![snake](https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake.svg)
+![snake](https://raw.githubusercontent.com/Allenchongtham/Allenchongtham/output/snake.svg)
